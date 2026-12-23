@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# 开发环境
+run/
+logs/
+doc/
+*.iml
+.idea/
+
+# 系统
+Thumbs.db
+.DS_Store

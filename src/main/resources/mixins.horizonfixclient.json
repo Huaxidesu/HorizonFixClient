@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "dev.dsmnh.horizon.fix.mixin",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinRandomThingsEnergyDistributor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

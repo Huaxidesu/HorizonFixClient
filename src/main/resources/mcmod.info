@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "horizonfixclient",
+    "name": "Horizon Fix Client",
+    "description": "纯客户端渲染修复：RandomThings 能量分配器在区块构建期间对缺失方块实体或空朝向做判空，异常状态回退侧面图标。服务端无需安装。",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/Huaxidesu/HorizonFixClient",
+    "updateUrl": "",
+    "authorList": ["dsmnh"],
+    "credits": "RandomThings, GTNewHorizons",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "useDependencyInformation": true
+  }
+]
